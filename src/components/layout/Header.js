@@ -476,7 +476,7 @@ const Header = () => {
           {/* Clean navigation grid */}
           <nav className="flex-1 p-8 overflow-y-auto overflow-x-hidden [&::-webkit-scrollbar]:w-2 [&::-webkit-scrollbar-track]:bg-gray-100 [&::-webkit-scrollbar-thumb]:bg-gray-300 [&::-webkit-scrollbar-thumb]:rounded-full [&::-webkit-scrollbar-thumb]:hover:bg-gray-400">
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6 gap-6 max-w-7xl mx-auto">
-              {console.log('Websites data:', config.websites) || config.websites && config.websites.length > 0 ? (
+              {console.log('Websites data:',) || config.websites && config.websites.length > 0 ? (
                 config.websites.map((item, index) => (
                   <div
                     key={index}

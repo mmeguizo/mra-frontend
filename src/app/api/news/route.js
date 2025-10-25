@@ -10,7 +10,7 @@ export async function GET() {
 
     // Try multiple approaches for Strapi v5 compatibility
     let newsUrl = `${process.env.STRAPI_URL}/api/news-items?filters[sites][slug][$eq]=${siteSlug}&sort[0]=publishedAt:desc`;
-    console.log('Fetching news with URL:', newsUrl);
+    // console.log('Fetching news with URL:', newsUrl);
     
     let newsRes = await fetch(newsUrl, {
       headers: {
@@ -25,7 +25,7 @@ export async function GET() {
     
     // If that fails, try without site filtering as fallback
     if (!newsRes.ok || newsData.error) {
-      console.log('Trying fallback approach without site filtering...');
+      // console.log('Trying fallback approach without site filtering...');
       newsUrl = `${process.env.STRAPI_URL}/api/news-items?sort[0]=publishedAt:desc`;
       newsRes = await fetch(newsUrl, {
         headers: {
